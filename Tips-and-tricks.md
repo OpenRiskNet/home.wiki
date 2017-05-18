@@ -11,3 +11,5 @@ In Jenkins to check whether the events are being received:
 
 1. Go to the job of concern
 1. Look at the "Repository Events" section and you should see a new event when a commit is made to GitHub
+
+An example can be found [here](https://jenkins.openrisknet.org/job/OpenRiskNet/job/example-java-servlet/).
