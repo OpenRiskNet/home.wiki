@@ -7,3 +7,6 @@ Instructions for setting up the environment (work in progress) can be found here
 [here](https://github.com/OpenRiskNet/home/blob/master/jenkins/setup.sh)
 
 These documents contain general information of the purpose of the ORN [GitHub](https://docs.google.com/document/d/1VPPHCWEw_XrzyFYN8khnPZDoON4qz3Epnw7_DmWKJCo/edit) and [Development infrastructure](https://docs.google.com/document/d/1lnO8cbewxOqh2EjmoCnxHDht-f3ssC4mlm_TQKQJHrU/edit) environments.
+
+## Back up and restore policies
+**TODO**: describe how the Jenkins data is stored and how the environment can be restored in case of a failure.
