@@ -63,7 +63,8 @@ curl -X GET -H "subjectid: AQIC5wM2LY4SfcytYPj_7-vimnp0ijCFwvvHTK6OJOpczGQ.*AAJT
 ```
 Result: When the task is completed the response JSON looks like this:
 
-![](http://images/useCase2images/step4.2.png)
+
+![](images/useCase2images/step4.2.png)
 
 Model URI can be found under “resultURI”. Comments and percentageCompleted can be used to update a related UI. 
 
