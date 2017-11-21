@@ -1,6 +1,6 @@
 Welcome to the OpenRiskNet wiki!
 
-This is the main resource for developer documentation in the OpenRiskNet project.
+This is the main resource for developer documentation in the [OpenRiskNet](https://openrisknet.org) project.
 
 ## Getting started, helpdesk and FAQ
 This type of support is available on [OpenRiskNet Helpdesk](https://openrisknet.freshdesk.com)
