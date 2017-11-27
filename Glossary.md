@@ -5,6 +5,7 @@ This section contains a list of terms or abbreviations with their definition (an
 * [AOP](https://aopwiki.org/) = Adverse Outcome Pathway
 * API = Application Programming Interface
 * BFO = Basic Formal Ontology
+* CD = Continuous Delivery
 * CDK = Chemistry Development Kit
 * CEFIC = European Chemical Industry Council
 * CI = Continuous Integration
@@ -53,6 +54,7 @@ This section contains a list of terms or abbreviations with their definition (an
 * SEND = Standard for Exchange of Nonclinical Data
 * SPARQL = SPARQL Protocol and RDF Query Language
 * SQL = Structured Query Language
+* SSC = Swedish National Infrastructure for Computing (SNIC) Science Cloud
 * SSO = Single sign-on
 * [ToxBank](http://cordis.europa.eu/project/rcn/97715_en.html) = Supporting integrated data analysis and servicing of alternative testing methods in toxicology (EU FP7 Project 2011-2015)
 * VRE = Virtual Research Environment
