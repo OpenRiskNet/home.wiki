@@ -9,6 +9,7 @@ This section contains a list of terms or abbreviations with their definition (an
 * CEFIC = European Chemical Industry Council
 * CI = Continuous Integration
 * CICD = Continuous Integration and Continuous Deployment
+* CLI = Command-line interface
 * [diXa Data Warehouse](https://www.ebi.ac.uk/biostudies/diXa/studies/) = A collection of European Toxicogenomics experiments with cross-links to chemical and molecular medicine databases
 * DoA = Description of Action
 * DoW = Description of Work
