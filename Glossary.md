@@ -11,6 +11,7 @@ This section contains a list of terms or abbreviations with their definition (an
 * CI = Continuous Integration
 * CICD = Continuous Integration and Continuous Deployment
 * CLI = Command-line interface
+* CS = Case Study
 * [diXa Data Warehouse](https://www.ebi.ac.uk/biostudies/diXa/studies/) = A collection of European Toxicogenomics experiments with cross-links to chemical and molecular medicine databases
 * DoA = Description of Action
 * DoW = Description of Work
@@ -57,4 +58,5 @@ This section contains a list of terms or abbreviations with their definition (an
 * SSC = Swedish National Infrastructure for Computing (SNIC) Science Cloud
 * SSO = Single sign-on
 * [ToxBank](http://cordis.europa.eu/project/rcn/97715_en.html) = Supporting integrated data analysis and servicing of alternative testing methods in toxicology (EU FP7 Project 2011-2015)
+* UC = Use Case
 * VRE = Virtual Research Environment
