@@ -1,5 +1,7 @@
 This section contains a list of terms or abbreviations with their definition (and definition source if available), used in the context of OpenRiskNet project and its infrastructure development.
 
+***
+
 * AA = Authorization and Authentication
 * [ACEnano](http://cordis.europa.eu/project/rcn/206749_en.html) = Analytical and Characterisation Excellence in nanomaterial risk assessment: A tiered approach (EU H2020 Project 2017-2020)
 * [AOP](https://aopwiki.org/) = Adverse Outcome Pathway
