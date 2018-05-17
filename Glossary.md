@@ -2,7 +2,8 @@ This section contains a list of terms or abbreviations with their definition (an
 
 ***
 
-* AA = Authorization and Authentication
+* AA = Authentication and Authorisation
+* AAI = Authentication and Authorisation Infrastructure
 * [ACEnano](http://cordis.europa.eu/project/rcn/206749_en.html) = Analytical and Characterisation Excellence in nanomaterial risk assessment: A tiered approach (EU H2020 Project 2017-2020)
 * [AOP](https://aopwiki.org/) = Adverse Outcome Pathway
 * API = Application Programming Interface
@@ -59,6 +60,7 @@ This section contains a list of terms or abbreviations with their definition (an
 * SQL = Structured Query Language
 * SSC = Swedish National Infrastructure for Computing (SNIC) Science Cloud
 * SSO = Single sign-on
+* TLS = Transport Layer Security
 * [ToxBank](http://cordis.europa.eu/project/rcn/97715_en.html) = Supporting integrated data analysis and servicing of alternative testing methods in toxicology (EU FP7 Project 2011-2015)
 * UC = Use Case
 * VRE = Virtual Research Environment
