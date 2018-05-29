@@ -7,7 +7,7 @@ This section contains a list of terms or abbreviations with their definition (an
 * AOP = Adverse Outcome Pathway
 * API = Application Programming Interface
 * BFO = Basic Formal Ontology
-* CD = Continuous Delivery
+* CD = Continuous Deployment
 * CDK = Chemistry Development Kit
 * CI = Continuous Integration
 * CICD = Continuous Integration and Continuous Deployment
