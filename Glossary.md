@@ -1,7 +1,7 @@
 This section contains a list of terms or abbreviations with their definition (and definition source if available), used in the context of OpenRiskNet project and its infrastructure development.
 
 ***
-### Technical terms
+### Scientific and Technical terms
 * AA = Authentication and Authorisation
 * AAI = Authentication and Authorisation Infrastructure
 * AOP = Adverse Outcome Pathway
@@ -31,11 +31,14 @@ This section contains a list of terms or abbreviations with their definition (an
 * OECD HT = OECD harmonized templates
 * OpenID = Open standard and decentralized authentication protocol
 * OWL = Web Ontology Language
+* PBPK = Physiologically based pharmacokinetic
+* PK = Pharmacokinetic
 * PostgreSQL = Object-relational database with an emphasis on extensibility and standards compliance
 * QL = Query Language
 * QSAR = Quantitative structure–activity relationship
 * REST = Representational State Transfer
-* RDF = Resource Description Framework 
+* RDF = Resource Description Framework
+* SOM = Site of metabolism
 * SEND = Standard for Exchange of Nonclinical Data
 * SPARQL = SPARQL Protocol and RDF Query Language
 * SQL = Structured Query Language
@@ -53,6 +56,7 @@ This section contains a list of terms or abbreviations with their definition (an
 * EFSA = European Food Safety Authority
 * EMA = European Medicines Agency
 * EPA = Environmental Protection Agency
+* FDA = Food and Drug Administration in US
 * JRC = Joint Research Centre
 * NSC = European NanoSafety Cluster
 * OECD = Organization for Economic Co-operation and Development
