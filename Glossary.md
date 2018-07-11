@@ -1,4 +1,4 @@
-This section contains a list of terms or abbreviations with their definition (and definition source if available), used in the context of OpenRiskNet project and its infrastructure development.
+This section contains a list of terms or abbreviations with their definition, used in the context of OpenRiskNet project and its infrastructure development: scientific and technical terms, organisations / infrastructures acronyms and projects acronyms.
 
 ***
 ### Scientific and Technical terms
@@ -50,6 +50,7 @@ This section contains a list of terms or abbreviations with their definition (an
 ### Organisations / infrastructures acronyms
 * CEFIC = European Chemical Industry Council
 * [diXa Data Warehouse](https://www.ebi.ac.uk/biostudies/diXa/studies/) = A collection of European Toxicogenomics experiments with cross-links to chemical and molecular medicine databases
+* DG CONNECT = The Directorate‑General of EC for Communications Networks, Content and Technology 
 * EC = European Commission
 * ECHA = European Chemicals Agency
 * EFPIA = European Federation of Pharmaceutical Industries and Associations
