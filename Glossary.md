@@ -18,6 +18,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * DW = Data Warehouse
 * ENM = Engineered Nanomaterials
 * GraphQL = Query language for APIs, and a server-side runtime for executing queries by using a type system defined for the data
+* FAIR = findable, accessible, interoperable and reusable
 * HPC = High Performance Computing
 * HTTP = Hypertext Transfer Protocol
 * IaaS = Infrastructure as a Service
