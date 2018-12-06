@@ -47,6 +47,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * SSO = Single sign-on
 * TLS = Transport Layer Security
 * UC = Use Case
+* URI = Uniform Resource Identifier
 * VRE = Virtual Research Environment
 
 ### Organisations / infrastructures acronyms
