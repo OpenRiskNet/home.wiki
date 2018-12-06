@@ -34,6 +34,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * OWL = Web Ontology Language
 * PBPK = Physiologically based pharmacokinetic
 * PK = Pharmacokinetic
+* POSIX = Portable Operating System Interface
 * PostgreSQL = Object-relational database with an emphasis on extensibility and standards compliance
 * QL = Query Language
 * QSAR = Quantitative structure–activity relationship
