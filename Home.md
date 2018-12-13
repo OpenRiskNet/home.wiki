@@ -13,5 +13,15 @@ This type of support is available on [OpenRiskNet Helpdesk](https://openrisknet.
 * [[Glossary]] of the terms used in the project
 * [[Tips-and-tricks]]
 
+## Inter-operable OpenRiskNet Services
+
+OpenRiskNet is defining a mechanism for describing services and data that facilitates inter-operability between services deployed to an OpenRiskNet VRE. The mechanism for this is to:
+
+1. Define OpenAPI 3.0 (previously known as Swagger) descriptors for REST web services, supplemented with JsonLD annotations that enhance those ontological descriptions with semantic meaning.
+2. Annotate your service's and/or route's OpenShift deployment template with annotations that describes it as an OpenRiskNet compliant service which will result in it being recognised by the OpenRiskNet registry, incorporated into the list of available services and being searchable with semantic queries (e..g for services that generate a particular type of output).
+
+* [[Writing OpenAPI and JsonLD descriptors]]
+* [[Annotating your service to make it discoverable]]
+
 ## Developer sections for use cases
 * [[UseCase-2-Pseudocode]]
