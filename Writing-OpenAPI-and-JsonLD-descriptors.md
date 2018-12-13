@@ -1,0 +1,6 @@
+Services should be REST web services described using OpenAPI 3.0 (Swagger) descriptors, annotation with ontological definitions defined using JsonLD.
+
+* [Open API 3.0 Specification](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md)
+* [JsonLD](https://json-ld.org/)
+
+TODO - provide links and guidance to how to annotate your services.
