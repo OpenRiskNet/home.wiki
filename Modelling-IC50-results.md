@@ -26,7 +26,7 @@ It is not mandatory to use the whole model. For instance, assays are highly vari
 
 The Json Schema we defined is this (note: this is not currently syntactically correct - this will be updated soon):
 
-```
+```yaml
 components:
   schemas:
     quantity:
