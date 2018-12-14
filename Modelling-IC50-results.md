@@ -1,3 +1,5 @@
+At the OpenRiskNet Hackathon in Brussels on 13-14 Dec 2018 we undertook an exercise on this IC50 data with a view to how to model IC50 assay with Json Schema (with respect to OpenAPI definitions) and how to semantically annotate this using Json-LD. OpenAPI (along with Json schema) provides the structured definition of the data whilst Json-LD is used to add semantic meaning to this payload using ontologies.
+
 # Ontology IRIs needed
 
 For:
@@ -19,9 +21,7 @@ For:
 
 # Modelling
 
-At the OpenRiskNet Hackathon in Brussels on 13-14 Dec 2018 we undertook an exercise on this IC50 data with a view to how to model this with Json Schema (with respect to OpenAPI definitions) and how to semantically annotate this using Json-LD.
-
-The idea was to define some key components of a data model for describing IC50 results that can be used by applications.
+The idea was to define some key components of an OpenAPI data model for describing IC50 results that can be used by applications.
 It is not mandatory to use the whole model. For instance, assays are highly variable in nature so it might be more appropriate to create your own custom assay model that uses the model for an IC50 result. Alternatively the `quantity` and `quantityRange` schema object can be re-used in many other cases.
 
 The Json Schema we defined is this (note: this is not currently syntactically correct - this will be updated soon):
@@ -97,4 +97,7 @@ components:
 Actions that remain:
 
 * Review the IC50 model and see how it works for some real data sets.
+* Mock up some use cases
+  * Performing curve fit on assay data to generate IC50s
+  * Sending IC50 data to application e.g. for generating a predictive model
 * Investigate how to annotate this with Json-LD descriptions. Will too much end up being duplicated in the Json schema and the ontology definitions.
