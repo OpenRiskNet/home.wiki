@@ -12,6 +12,7 @@ This type of support is available on [OpenRiskNet Helpdesk](https://openrisknet.
 * [[Development-Guidelines]]
 * [[Glossary]] of the terms used in the project
 * [[Tips-and-tricks]]
+* [[Apache-Spring-Microservice]] a recipe for creating a java microservice with REST / OpenAPI 3.0 / docker 
 
 ## Inter-operable OpenRiskNet Services
 
