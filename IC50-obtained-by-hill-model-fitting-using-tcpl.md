@@ -2,7 +2,7 @@
 
 For:
 
-* [IC50](http://www.bioassayontology.org/bao#BAO_0000190) (in ENM, from BAO)
+* [IC50](https://bioportal.bioontology.org/ontologies/ENM/?p=classes&conceptid=http%3A%2F%2Fwww.bioassayontology.org%2Fbao%23BAO_0000190) (in ENM, from BAO)
 * hill model fitting (Hill equation in BAO; [added](https://github.com/enanomapper/ontologies/commit/0db49bb13cb8200ee023fc5c262450cf452059cc))
 * tcpl (too specific, won't do)
 
