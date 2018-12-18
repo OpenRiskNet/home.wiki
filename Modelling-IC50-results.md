@@ -107,3 +107,7 @@ TODO - provide JSON examples using these definitions
   * Sending IC50 data to application e.g. for generating a predictive model
 * Investigate how to annotate this with Json-LD descriptions. Will too much end up being duplicated in the Json schema and the ontology definitions?
 * Investigate how this impacts existing APIs such as [OpenTox](http://www.opentox.net/opentox-api).
+* write up the benefits for service providers
+  * show how we are using the annotation
+  * show how it makes their work more FAIR
+* develop (SPARQL) queries that will show the adoption of annotation and summarizes how it is used
