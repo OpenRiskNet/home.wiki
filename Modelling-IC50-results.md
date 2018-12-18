@@ -63,7 +63,7 @@ components:
       required:
       - value
       properties:
-        value:
+        ic50:
           $ref: #components/schemas/quantity
         slope:
           type: number
@@ -77,7 +77,7 @@ components:
           type: number
           format: float
           description: Optional RMSE value for the replicates. The units are implicitly the same as those of the value 
-        standardDeviation: # units are implcit
+        standardDeviation:
           type: number
           format: float
           description: Optional standard deviation value for the replicates. The units are implicitly the same as those of the value
@@ -96,7 +96,48 @@ components:
              $ref: #components/schemas/ic50
 ```
 
-TODO - provide JSON examples using these definitions
+With this OpenAPI definition your JSON payloads might look like this:
+
+For a simple `quantity`:
+
+```json
+{"value": 1.23, "unit": "mg/ml"}
+```
+
+For a `quantity` with an optional modifier:
+
+```json
+{"value": 1.23, "unit": "mg/ml", "modifier": ">"}
+```
+
+For an array of `quantities`:
+
+```json
+[{"value": 1.23, "unit": "mg/ml"},{"value": 1.23, "unit": "mg/ml", "modifier": ">"}]
+```
+
+For a `quantity range`:
+
+```json
+{ "lowerValue": {"value": 1.23, "unit": "mg/ml"}, "upperValue": {"value": 3.45, "unit": "mg/ml"}}
+```
+
+For a minimal `ic50` with only a value:
+
+```json
+{"ic50": {"value": 1.23, "unit": "mg/ml"}}
+```
+
+For a more complete `ic50`:
+
+```json
+{
+"ic50": {"value": 1.23, "unit": "mg/ml"},
+"slope": 0.97,
+"numReplicates": 3,
+"standardDeviation": 0.57
+}
+```
 
 ## Actions that remain
 
