@@ -94,10 +94,14 @@ components:
              $ref: #components/schemas/ic50
 ```
 
-Actions that remain:
+TODO - provide JSON examples using these definitions
+
+## Actions that remain
 
 * Review the IC50 model and see how it works for some real data sets.
+* Define how a flat data model (e.g. CSV file) can be annotated so that it can be converted into this type of model.
 * Mock up some use cases
   * Performing curve fit on assay data to generate IC50s
   * Sending IC50 data to application e.g. for generating a predictive model
-* Investigate how to annotate this with Json-LD descriptions. Will too much end up being duplicated in the Json schema and the ontology definitions.
+* Investigate how to annotate this with Json-LD descriptions. Will too much end up being duplicated in the Json schema and the ontology definitions?
+* Investigate how this impacts existing APIs such as [OpenTox](http://www.opentox.net/opentox-api).
