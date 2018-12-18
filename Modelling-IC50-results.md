@@ -139,16 +139,30 @@ For a more complete `ic50`:
 }
 ```
 
+## Use cases
+
+### Mapping between schemas
+
+This definition of types such as `quantity` and `ic50` that allow information to be structured is inherently better than having it in non-structured form as it permits inference of meaning and reduces the chance of misusing data. However most data is only available in unstructured or semi-structured form. A common example might be IC50 data that is present in a CSV file where the value, units and modifier may be present in separate columns, with the association between the columns being inferred by a naming convention, of left to the user to assume.
+
+We want to allow this sort of information to be annotated in such a way that it allows the structure of the data to be automatically inferred. With this it then become possible to convert the data from unstructured form to the structured form.
+
+As an example we have some IC50 data in CSV format. The file is here (link needed), and the first few lines reproduced below:
+
+```
+bla,bla,bla
+```
+*The challenge*: to provide a semantic annotation that allows the unstructured CSV data to be converted to the form defined by the OpenAPI definition described above.
+
 ## Actions that remain
 
 * Review the IC50 model and see how it works for some real data sets.
-* Define how a flat data model (e.g. CSV file) can be annotated so that it can be converted into this type of model.
 * Mock up some use cases
   * Performing curve fit on assay data to generate IC50s
   * Sending IC50 data to application e.g. for generating a predictive model
 * Investigate how to annotate this with Json-LD descriptions. Will too much end up being duplicated in the Json schema and the ontology definitions?
 * Investigate how this impacts existing APIs such as [OpenTox](http://www.opentox.net/opentox-api).
-* write up the benefits for service providers
+* Write up the benefits for service providers
   * show how we are using the annotation
   * show how it makes their work more FAIR
-* develop (SPARQL) queries that will show the adoption of annotation and summarizes how it is used
+* Develop (SPARQL) queries that will show the adoption of annotation and summarizes how it is used
