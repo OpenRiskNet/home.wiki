@@ -11,7 +11,6 @@ TODO - add links to other related docs.
 
 ## Examples
 
-* [[The BridgeDb Notebook]]
 * [[Modelling IC50 results]]
 
 TODO - provide other links and guidance to how to annotate your services.
