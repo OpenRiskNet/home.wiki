@@ -1,26 +1,78 @@
 Welcome to the OpenRiskNet wiki!
 
-This is the main resource for developer documentation in the [OpenRiskNet](https://openrisknet.org) project.
+This is the main resource for developer documentation in the
+[OpenRiskNet](https://openrisknet.org) project.
 
 ## Getting started, helpdesk and FAQ
-This type of support is available on [OpenRiskNet Helpdesk](https://openrisknet.freshdesk.com)
+This type of support is available on
+[OpenRiskNet Helpdesk](https://openrisknet.freshdesk.com)
 
-## OpenRiskNet VRE and application deployments
- 
-* [Working with Docker](https://github.com/OpenRiskNet/home/tree/master/docker)
-* [Working with OpenShift](https://github.com/OpenRiskNet/home/tree/master/openshift), including a suite of [Recipes](https://github.com/OpenRiskNet/home/tree/master/openshift/recipes) for getting started, different types of OpenShift [Environments](https://github.com/OpenRiskNet/home/tree/master/openshift/environments), and various [Deployments](https://github.com/OpenRiskNet/home/tree/master/openshift/deployments), which are infrastructure or end-user applications that can be deployed to an OpenRiskNet environment (also know as a Virtual Research Environment, or VRE).
-* [[CI-CD-environment]]: Description of the Continuous Integration / Continuous Deployment environment
-* [[Development-Guidelines]]
-* [[Glossary]] of the terms used in the project
-* [[Tips-and-tricks]]
-* [[Apache-Spring-Microservice]] a recipe for creating a java microservice with REST / OpenAPI 3.0 / docker (TODO - move this example to the `recipes` location in the second link)  
+## OpenRiskNet VRE
+The OpenRiskNet VRE is based on OpenShift [OKD](https://www.okd.io),
+a community distribution of Kubernetes that powers RedHat OpenShift.
+
+>   As well as the community (open source) distribution, RedHat offer
+    subscription-based services of the platform, described 
+    [here](https://www.openshift.com).
+
+Currently the OpenRiskNet project has production and development clusters
+of OpenShift, running as a courtesy on the Swedish Science Cloud (SCC) in the
+UPPMAX and HPC2N regions with the consoles available at the following URLs: -
+
+-   [https://prod.openrisknet.org/console/](https://prod.openrisknet.org/console/)
+-   [https://dev.openrisknet.org/console/](https://dev.openrisknet.org/console/)
+
+These clusters were crafted by hand using the OpenShift installation
+guide and related Ansible playbooks but for future VREs the
+formation of the cluster has been encapsulated by the OpenRiskNet
+**OKD Orchestrator**, a convenient utility designed to simplify the
+creation of OpenShift OKD compute environments.
+
+The [OKD Orchestrator](https://github.com/InformaticsMatters/okd-orchestrator)
+allows you to define the topology of your cluster using _deployment configurations_
+that are designed to simplify and automate cluster formation. The _configurations_
+are YAML files that the orchestrator interprets, uses to create your compute
+instances and deploy and finally configure OpenShift OKD v3.11.
+
+The orchestrator contains two example cluster definitions
+and initial support for AWS and _Bare Metal_ cluster hardware.
+Comprehensive documentation can be found in the repository's _GitHib Pages_.
+
+## OpenRiskNet application deployments
+OpenRiskNet applications are deployed into the VRE using container images
+that are managed by OpenShift YAML-based template files that describe the
+application's _Pod_ (container image) its _Services_ (and external _Routes_ if
+required) and any _persistent storage_.
+
+>   Eventually services should be installed using either the Template
+    Broker (TSB) or Ansible Broker (ASB). For the time-being applications
+    are deployed by individual groups using their own template files.
+
+*   [Working with Docker](https://github.com/OpenRiskNet/home/tree/master/docker)
+*   [Working with OpenShift](https://github.com/OpenRiskNet/home/tree/master/openshift),
+    including a suite of [Recipes](https://github.com/OpenRiskNet/home/tree/master/openshift/recipes)
+    for getting started, different types of OpenShift [Environments](https://github.com/OpenRiskNet/home/tree/master/openshift/environments),
+    and various [Deployments](https://github.com/OpenRiskNet/home/tree/master/openshift/deployments),
+    which are infrastructure or end-user applications that can be deployed to
+    an OpenRiskNet Virtual Research Environment (VRE).
+*   [[CI-CD-environment]]: Description of the Continuous Integration / Continuous Deployment environment
+*   [[Development-Guidelines]]
+*   [[Glossary]] of the terms used in the project
+*   [[Tips-and-tricks]]
 
 ## Inter-operable OpenRiskNet Services
 
 OpenRiskNet is defining a mechanism for describing services and data that facilitates inter-operability between services deployed to an OpenRiskNet VRE. The mechanism for this is to:
 
-1. Define OpenAPI 3.0 (previously known as Swagger) descriptors for REST web services, supplemented with JSON-LD annotations that enhance those ontological descriptions with semantic meaning.
-2. Annotate your service's and/or route's OpenShift deployment template with annotations that describes it as an OpenRiskNet compliant service which will result in it being recognised by the OpenRiskNet registry, incorporated into the list of available services and being searchable with semantic queries (e.g. for services that generate a particular type of output).
+1.  Define OpenAPI 3.0 (previously known as Swagger) descriptors for REST web
+    services, supplemented with JSON-LD annotations that enhance those
+    ontological descriptions with semantic meaning.
+2.  Annotate your service's and/or route's OpenShift deployment template with
+    annotations that describes it as an OpenRiskNet compliant service which
+    will result in it being recognised by the OpenRiskNet registry,
+    incorporated into the list of available services and being searchable
+    with semantic queries (e.g. for services that generate a particular type
+    of output).
 
 * [[Writing OpenAPI and JSON-LD descriptors]]
 * [[Annotating your service to make it discoverable]]

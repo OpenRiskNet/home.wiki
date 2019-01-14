@@ -6,6 +6,8 @@ This section contains a list of terms or abbreviations with their definition, us
 * AAI = Authentication and Authorisation Infrastructure
 * AOP = Adverse Outcome Pathway
 * API = Application Programming Interface
+* ASB = Ansible Service broker (OpenShift)
+* AWS = Amazon Web Services
 * BFO = Basic Formal Ontology
 * CD = Continuous Deployment
 * CDK = Chemistry Development Kit
@@ -21,6 +23,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * FAIR = findable, accessible, interoperable and reusable
 * HPC = High Performance Computing
 * HTTP = Hypertext Transfer Protocol
+* HTTPS = Hypertext Transfer Protocol Secure
 * IaaS = Infrastructure as a Service
 * IRI = Internationalized Resource Identifier
 * JSON-LD = JavaScript Object Notation for Linked Data
@@ -30,6 +33,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * NoSQL = Database providing a mechanism for storage and retrieval of data which is modeled in means other than the tabular relations used in relational databases
 * OAuth = Open standard for access delegation, commonly used as a way for Internet users to grant websites or applications access to their information on other websites but without giving them the passwords
 * OECD HT = OECD harmonized templates
+* OKD = Origin Community Distribution (of Kubernetes)
 * OpenID = Open standard and decentralized authentication protocol
 * OWL = Web Ontology Language
 * PBPK = Physiologically based pharmacokinetic
@@ -46,6 +50,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * SQL = Structured Query Language
 * SSO = Single sign-on
 * TLS = Transport Layer Security
+* TSB = Template Service Broker (OpenShift)
 * UC = Use Case
 * URI = Uniform Resource Identifier
 * VRE = Virtual Research Environment
