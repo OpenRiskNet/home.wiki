@@ -12,7 +12,7 @@ The OpenRiskNet VRE is based on OpenShift [OKD](https://www.okd.io),
 a community distribution of Kubernetes that powers RedHat OpenShift.
 
 >   As well as the community (open source) distribution, RedHat offer
-    subscription-based services of the platform, described 
+    subscription-based services of the platform, described
     [here](https://www.openshift.com).
 
 Currently the OpenRiskNet project has production and development clusters
@@ -76,6 +76,7 @@ OpenRiskNet is defining a mechanism for describing services and data that facili
 
 * [[Writing OpenAPI and JSON-LD descriptors]]
 * [[Annotating your service to make it discoverable]]
+* [[Annotating API to make it queryable]]
 
 ## Developer sections for use cases
 * [[UseCase-2-Pseudocode]]
