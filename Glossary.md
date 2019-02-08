@@ -54,6 +54,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * UC = Use Case
 * URI = Uniform Resource Identifier
 * VRE = Virtual Research Environment
+* WP = Work Package
 
 ### Organisations / infrastructures acronyms
 * CEFIC = European Chemical Industry Council
