@@ -82,3 +82,12 @@ This section contains a list of terms or abbreviations with their definition, us
 * [OpenTox](http://cordis.europa.eu/project/rcn/87812_en.html) = An Open Source Predictive Toxicology Framework (EU FP7 Project 2008-2011)
 * [PhenoMeNal](http://cordis.europa.eu/project/rcn/194953_en.html) - A comprehensive and standardised e-infrastructure for analysing medical metabolic phenotype data (EU H2020 Project 2015-2018)
 * [ToxBank](http://cordis.europa.eu/project/rcn/97715_en.html) = Supporting integrated data analysis and servicing of alternative testing methods in toxicology (EU FP7 Project 2011-2015)
+
+### OpenRiskNet case studies
+* [DataCure](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-datacure/) = Data curation and creation of pre-reasoned datasets and searching
+* [ModelRX](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-modelrx/) = Modelling for Prediction or Read Across
+* [SysGroup](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-sysgroup/) = A systems biology approach for grouping compounds
+* [MetaP](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-metap/) = Metabolism Prediction
+* [AOPLink](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-aoplink/) = Identification and Linking of Data related to AOPWiki
+* [TGX](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-tgx/) = Toxicogenomics-based prediction and mechanism identification
+* [RevK](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-revk/) = Reverse dosimetry and PBPK prediction]
