@@ -53,6 +53,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * TSB = Template Service Broker (OpenShift)
 * UC = Use Case
 * URI = Uniform Resource Identifier
+* URL = Uniform Resource Locator
 * VRE = Virtual Research Environment
 * WP = Work Package
 
