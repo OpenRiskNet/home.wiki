@@ -106,11 +106,11 @@ _TODO - describe this further_.
 
 ## Authentication
 
-Add your application to the OpenRiskNet Realm in Keycloak so that users get a good Single Sign On experience. 
+Add your application as a `client` in the OpenRiskNet Realm in Keycloak and setup your application to require 
+authenticated users. This ensures that users get a good Single Sign On experience and we can effectively monitor how
+much the different ORN applications are being used. 
 
-As and example for automatically doing this as part of deployment see the 
-[Squonk app](https://github.com/InformaticsMatters/squonk/blob/openshift/openshift/templates/README.md) 
-deployment guide.
+See [[Adding-Authentication]] for guidelines on how to do this.
 
 ## Consider use of Infrastructure components
 
