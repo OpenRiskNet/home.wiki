@@ -17,7 +17,7 @@ We are proposing different levels of compliance for ORN applications:
 [here](https://github.com/OpenRiskNet/home/tree/master/openshift/deployments)) for deploying the application. The process is manual but other users should be able to follow the instructions.
 2. **Good Hygiene**: pods do not run as root user, have readiness and liveness probes and user resource requests
 and limits appropriately and applications have enabled authentication where appropriate.
-3. **Browser Installable**: Applications are deployable through the web console using either the Template Service Broker or the Ansible Service Broker (note: in future 'Operators' will likely supersede these).
+3. **Console Installable**: Applications are deployable through the web console using either the Template Service Broker or the Ansible Service Broker (note: in future 'Operators' will likely supersede these).
 
 We recommend that all applications aim to get to at least level 2. 
 
