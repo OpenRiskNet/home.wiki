@@ -56,8 +56,8 @@ required) and any _persistent storage_.
     which are infrastructure or end-user applications that can be deployed to
     an OpenRiskNet Virtual Environment (VE).
 *   [[CI-CD-environment]]: Description of the Continuous Integration / Continuous Deployment environment
-*   [[Development-Guidelines]]
-*   [[Deployment-Guidelines]]: Guideline for deploying applications to an ORN VE
+*   [[Development-Guidelines]]: Developer guidelines
+*   [[Deployment-Guidelines]]: Guidelines for deploying applications to an ORN VE
 *   [[Glossary]] of the terms used in the project
 *   [[Tips-and-tricks]]
 
