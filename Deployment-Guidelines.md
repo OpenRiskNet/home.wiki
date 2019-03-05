@@ -96,7 +96,7 @@ later.
 Make your services discoverable by the ORN Service Registry by adding annotations to your Service defintions that the 
 registry will discover when your services start or stop.
 
-This is described in the [Wiki](https://github.com/OpenRiskNet/home/wiki/Annotating-your-service-to-make-it-discoverable).
+This is described in [[Annotating-your-service-to-make-it-discoverable]].
 
 ## Health checks
 Make sure your pods have health checks.
