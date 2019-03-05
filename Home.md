@@ -7,8 +7,8 @@ This is the main resource for developer documentation in the
 This type of support is available on
 [OpenRiskNet Helpdesk](https://openrisknet.freshdesk.com)
 
-## OpenRiskNet VRE
-The OpenRiskNet VRE is based on OpenShift [OKD](https://www.okd.io),
+## OpenRiskNet Virtual Environment
+The OpenRiskNet VE is based on OpenShift [OKD](https://www.okd.io),
 a community distribution of Kubernetes that powers RedHat OpenShift.
 
 >   As well as the community (open source) distribution, RedHat offer
@@ -23,7 +23,7 @@ UPPMAX and HPC2N regions with the consoles available at the following URLs: -
 -   [https://dev.openrisknet.org/console/](https://dev.openrisknet.org/console/)
 
 These clusters were crafted by hand using the OpenShift installation
-guide and related Ansible playbooks but for future VREs the
+guide and related Ansible playbooks but for future VEs the
 formation of the cluster has been encapsulated by the OpenRiskNet
 **OKD Orchestrator**, a convenient utility designed to simplify the
 creation of OpenShift OKD compute environments.
@@ -39,7 +39,7 @@ and initial support for AWS and _Bare Metal_ cluster hardware.
 Comprehensive documentation can be found in the repository's _GitHib Pages_.
 
 ## OpenRiskNet application deployments
-OpenRiskNet applications are deployed into the VRE using container images
+OpenRiskNet applications are deployed into the VE using container images
 that are managed by OpenShift YAML-based template files that describe the
 application's _Pod_ (container image) its _Services_ (and external _Routes_ if
 required) and any _persistent storage_.
@@ -54,15 +54,16 @@ required) and any _persistent storage_.
     for getting started, different types of OpenShift [Environments](https://github.com/OpenRiskNet/home/tree/master/openshift/environments),
     and various [Deployments](https://github.com/OpenRiskNet/home/tree/master/openshift/deployments),
     which are infrastructure or end-user applications that can be deployed to
-    an OpenRiskNet Virtual Research Environment (VRE).
+    an OpenRiskNet Virtual Environment (VE).
 *   [[CI-CD-environment]]: Description of the Continuous Integration / Continuous Deployment environment
 *   [[Development-Guidelines]]
+*   [[Deployment-Guidelines]]: Guideline for deploying applications to an ORN VE
 *   [[Glossary]] of the terms used in the project
 *   [[Tips-and-tricks]]
 
 ## Inter-operable OpenRiskNet Services
 
-OpenRiskNet is defining a mechanism for describing services and data that facilitates inter-operability between services deployed to an OpenRiskNet VRE. The mechanism for this is to:
+OpenRiskNet is defining a mechanism for describing services and data that facilitates inter-operability between services deployed to an OpenRiskNet VE. The mechanism for this is to:
 
 1.  Define OpenAPI 3.0 (previously known as Swagger) descriptors for REST web
     services, supplemented with JSON-LD annotations that enhance those
