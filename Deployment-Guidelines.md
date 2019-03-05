@@ -85,12 +85,15 @@ can be generated and its easy to exceed this when testing.
 
 ### Publish your application
 Let users know that your application is available for use.
-On the currnet ORN production site this involved adding a link to your app (the public routes) in this 
+On the current ORN production site this involved adding a link to your app (the public routes) in this 
 [landing page](https://home.prod.openrisknet.org/).
 
 To do this edit the `index.html` in this [GitHub repo](https://github.com/OpenRiskNet/landing_page).
 Committing a change to this repo will result in the page automatically being redeployed a few minutes 
 later.
+
+Also, add your application to the [list of services](https://openrisknet.org/e-infrastructure/services/) 
+on the main ORN website.
 
 ### Service discoverability
 Make your services discoverable by the ORN Service Registry by adding annotations to your Service defintions that the 
