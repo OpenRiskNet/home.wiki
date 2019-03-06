@@ -239,16 +239,33 @@ of database) then work with us to make this happen.
 
 Managers of other VEs will want to deploy your application. Make this easy by adding it to the 
 [OpenShift Service Catalog](https://docs.openshift.org/latest/architecture/service_catalog/index.html)
-(not to be confused with the OpenRiskNet Registry).
+(not to be confused with the OpenRiskNet Registry) or a project that has
+been specifically setup to house project templates.
 
-If you have are using a Template to deploy you are probably half way there already and can use the 
+If you are using a Template to deploy you are probably half way there already and can use the 
 [Template Service Broker](https://docs.openshift.org/latest/architecture/service_catalog/template_service_broker.html).
+Further, the VE may have a project that is specifically designed to deploy
+applications from templates. If so then our _recipe_
+[Serving applications from the OpenShift Template Service Broker (TSB)](https://github.com/OpenRiskNet/home/blob/master/openshift/recipes/serving-via-the-tsb.md)
+provides you with a helpful guide to serving your application from it.
 
-More complex deployments can use 
-[Ansible Playbook Bundles](https://docs.openshift.org/latest/apb_devel/index.html) with the 
-[Ansible Service Broker](https://docs.openshift.org/latest/architecture/service_catalog/ansible_service_broker.html).
- 
-_TODO - describe this further_. 
+Templates and the TSB are a _quick-and-easy_ way to deploy simple applications
+(those that require little in terms of existing services) but they are limited
+in that removal of the application requires manual effort (typically by removal
+of the project the application was deployed to).
+
+For better _full lifecycle_ control of applications you will need to invest
+time creating an **Ansible Playbook Bundle** or, beyond OpenShift 3.11, an **Operator**.
+Both of which are currently beyond the scope of this guide.
+
+For further reading visit the following: -
+
+-   [Ansible Playbook Bundles](https://docs.openshift.org/latest/apb_devel/index.html) with the 
+    [Ansible Service Broker](https://docs.openshift.org/latest/architecture/service_catalog/ansible_service_broker.html).
+-   The [Operator Framework](https://blog.openshift.com/introducing-the-operator-framework/).
+    Which is a _technology preview_ in OpenShift 3.11.
+
+_TODO - Do we need to cover APBs?_
 
 ## Continuous delivery
 
