@@ -272,7 +272,19 @@ _TODO - Do we need to cover APBs?_
 You should aim to have your application automatically re-deployed when it is updated.
 There are several approaches, but the 2 most common may be:
 
-1. update whenever a new Docker image is pushed to Docker Hub.
-1. Rebuild and deploy when updated code is pushed to GitHub.
+1. Pod containers update whenever a new Docker image is pushed to Docker Hub.
+1. Pod containers are rebuilt and deployed when updated code is pushed to GitHub.
 
-_TODO - describe this further_.
+### Updating on Docker Hub changes
+OpenShift can automatically re-deploy your Pod container(s) based on various
+_triggers_. A _trigger_ can be a change to an application's deployment
+configuration or the change in the external image. Our **knowledge base** article
+[Automatic Redeployment with ImageStreams](https://github.com/OpenRiskNet/home/blob/master/openshift/knowledge-base/automatic-redeployment-of-image-streams.md)
+is a handy reference guide.
+ 
+This approach is useful if you have a pre-existing test and deployment Framework
+that manages the publication of your container images.
+
+### Updating on GitHub changes
+
+_TODO - Write Me_.
