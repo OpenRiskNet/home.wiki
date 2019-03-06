@@ -37,7 +37,9 @@ Avoid running as the root user unless that is absolutely necessary, and that sho
 
 AIM: your containers can be run without the need to modify the default security settings.
 
-## Create an OpenShift user unique to your project
+## Project user
+
+You should create an OpenShift user that is unique to your project.
 
 The VE is likely to have an `admin` user. It is tempting to use this user because
 you can do _anything_. The problem with this user is that you can do _anything_!
