@@ -37,15 +37,18 @@ Avoid running as the root user unless that is absolutely necessary, and that sho
 
 AIM: your containers can be run without the need to modify the default security settings.
 
-## Create project-specific users
+## Create an OpenShift user unique to your project
 
-Do not rely on an OpenShift `admin` user. where possible use `admin` to create
+The VE is likely to have an `admin` user. It is tempting to use this user because
+you can do _anything_. The problem with this user is that you can do _anything_!
+But please avoid the OpenShift `admin` user. Where possible use `admin` to create
 a user that is specific to your deployment/project with limited privileges
-(See SCC below).
+(See SCC below) and instead of adding the required _privilege__ to your new user
+ask yourself whether you can avoid the privilege.
 
-A `developer` user may already be available, if so, and you'd prefer not
-to create your own user, use `developer` to create the project
-and deploy the application.
+Incidentally, a low-privilege `developer` user may already be available on the VE.
+If so, and you'd prefer not to create your own user, use `developer` to create
+the project and deploy the application.
 
 ## Create project-specific service accounts and SCCs
 
@@ -165,5 +168,3 @@ There are several approaches, but the 2 most common may be:
 1. Rebuild and deploy when updated code is pushed to GitHub.
 
 _TODO - describe this further_.
-
-
