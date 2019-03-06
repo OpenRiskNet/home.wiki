@@ -138,10 +138,11 @@ registry will discover when your services start or stop.
 
 This is described in [[Annotating-your-service-to-make-it-discoverable]].
 
-## Health checks ('probes')
-Make sure your pods have health checks. OpenShift uses these to determine
-whether to attach any designated **Service** to your Pod and also to
-determine whether the application behind the service is *healthy*.
+## Define pod probes
+Make sure your pods have suitable probes (health checks).
+OpenShift uses these to determine whether to attach any designated
+**Service** to your Pod and also to determine whether the application
+behind the service is *healthy*.
 
 They are extremely valuable and our FAQ on the topic
 [OpenShift Container Probes](https://github.com/OpenRiskNet/home/blob/master/openshift/knowledge-base/container-probes.md)
