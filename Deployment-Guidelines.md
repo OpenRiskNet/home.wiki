@@ -221,7 +221,7 @@ For the benefit of the entire VE you should strive to profile your application
 so that you understand its processing an memory needs in typical _stead state_
 and under _maximum load_. This is generally good advice but the benefit of
 doing so means that you can define sensible ane VE-friendly resources for
-the p}Pods in your application. Benefiting you and everyone in the VE.
+the Pods in your application. Benefiting you and everyone in the VE.
 
 ## Authentication
 
