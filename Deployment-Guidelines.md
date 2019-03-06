@@ -57,7 +57,7 @@ the project and deploy the application.
 ## Project SA and SCC
 
 OpenShift _users_ create projects and deploy applications but actions
-performed by the launched Pods take place using a **Servcie Account** (SA) whose
+performed by the launched Pods take place using a **Service Account** (SA) whose
 actions are constrained by a **Security Context Constraint** (SCC). If
 you do not specify a service account in your application a built-in (`default`)
 account ans SCC is used. This account has limited privileges,
@@ -83,7 +83,7 @@ typical template definition might look like this (edited for readability): -
 ```
 parameters:
 - name: APP_SA
-  value: my-servise-Account
+  value: my-service-account
   
 objects:
 - kind: DeploymentConfig
