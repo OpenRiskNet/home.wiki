@@ -129,7 +129,7 @@ registry will discover when your services start or stop.
 
 This is described in [[Annotating-your-service-to-make-it-discoverable]].
 
-## Health checks ('Probes')
+## Health checks ('probes')
 Make sure your pods have health checks. OpenShift uses these to determine
 whether to attach any designated **Service** to your Pod and also to
 determine whether the application behind the service is *healthy*.
@@ -141,14 +141,77 @@ provides some some helpful guidance.
 >   Use of a **liveness** probe is beneficial but remember that
     OpenShift will restart your Pod if this probe fails. 
 
-## Define resource limits
+## Define resource requests and limits
+OpenShift accommodates the definition of *Resource* **requests** and **limits**
+for your Pods providing OpenShift with guidance on its
+needs for the **CPU** and **Memory**.
 
-Define limits for CPU and memory for your pods. See [here](https://docs.openshift.org/3.7/dev_guide/compute_resources.html) 
-for more details.
+When defined, OpenShift will use the values to schedule the Pod onto a node
+with sufficient available resources and ensure that the
+defined limits are not exceeded when the Pod is running
+(for the benefit of other Pods on the same node)
 
-This allows K8S to better schedule pods on the cluster and to kill misbehaving pods.
+>   Refer to the **Compute Resources** section of the OpenShift
+    [Quotas and Limit Ranges](https://docs.openshift.org/3.7/dev_guide/compute_resources.html) 
+    guide for more details.
 
-_TODO - describe this further_.
+A **CPU Request** (measured in _millicores_) defines the _minimum_ amount of
+CPU your application Pod needs and OpenShift wil ensure that you're put on a node
+where you can get it. A **Limit** is used to place an upper-limit
+on your Pod's central-processor use.
+
+A **Memory Request** ensures that you will have the memory you need (as OpenShift
+will place you on a node that can satisfy your request). A
+**Limit** prevents you from using more memory than specified.
+
+While OpenShift can _gracefully_ _throttle_ the CPU for your Pod, preventing it from
+using more than your defined **limit**, it cannot do the same for memory. If you
+don't have enough CPU then you are essentially forced to slow down. But, if you
+need more memory little can be done to avoid potential `OutOfMemory`
+exceptions in your application (that you're unlikely to be able to handle anyway)
+and so your Pod will be automatically _killed_.
+
+Consequently if you try and use more CPU than your **limit** then OpenShift
+prevents you and you can continue to run. But, if you try and allocate more
+memory than your **limit** your Pod will be killed (and restarted).
+
+A template for a Pod that needs at least half a core with up to 2
+cores (in _bursts_) and that uses 128MB of memory but no more that 256MB
+would contain the following resource definition: -
+
+```
+parameters:
+- name: CPU_REQUEST
+  value: 500m
+- name: CPU_LIMIT
+  value: 2000m
+- name: MEM_REQUEST
+  value: 128Mi
+- name: MEM_LIMIT
+  value: 256Mi
+
+objects:
+- kind: DeploymentConfig
+  apiVersion: v1
+  spec:
+    template:
+      spec:
+        containers:
+        - image: me/my-image:latest
+          resources:
+            requests:
+              cpu: ${CPU_REQUEST}
+              memory: ${MEM_REQUEST}
+            limits:
+              cpu: ${CPU_LIMIT}
+              memory: ${MEM_LIMIT}
+```
+
+For the benefit of the entire VE you should strive to profile your application
+so that you understand its processing an memory needs in typical _stead state_
+and under _maximum load_. This is generally good advice but the benefit of
+doing so means that you can define sensible ane VE-friendly resources for
+the p}Pods in your application. Benefiting you and everyone in the VE.
 
 ## Authentication
 
@@ -196,4 +259,3 @@ There are several approaches, but the 2 most common may be:
 1. Rebuild and deploy when updated code is pushed to GitHub.
 
 _TODO - describe this further_.
-
