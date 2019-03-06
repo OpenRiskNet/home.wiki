@@ -54,7 +54,7 @@ Incidentally, a low-privilege `developer` user may already be available on the V
 If so, and you'd prefer not to create your own user, use `developer` to create
 the project and deploy the application.
 
-## Create project-specific service accounts and SCCs
+## Project service accounts and SCCs
 
 OpenShift _users_ create projects and deploy applications but actions
 performed by the launched Pods take place using a **Servcie Account** whose
