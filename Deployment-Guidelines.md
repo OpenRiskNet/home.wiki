@@ -96,27 +96,33 @@ objects:
 
 ## Routes should run over HTTPS
 
-The expectation nowadays is that HTTPS should be used for all traffic and that all certificates should be signed by 
-a trusted CA. Use of plain HTTP or self-signed certificates is frowned on.
+The expectation nowadays is that HTTPS should be used for all traffic and that
+all certificates should be signed by a trusted CA. Use of plain HTTP or
+self-signed certificates is frowned on.
 
-The [ACME Controller](acme-controller) tool that is expected to be deployed to any ORN Vhttps://github.com/OpenRiskNet/home/wiki/Annotating-your-service-to-make-it-discoverable VE makes this very simple to 
-achieve. All that is needed is to add this annotation to your route and [Let's Encrypt](https://letsencrypt.org/) 
+The [ACME Controller](acme-controller) tool that is expected to be deployed to
+any ORN VE makes this very simple to achieve.
+All that is needed is to add this annotation to your route and
+[Let's Encrypt](https://letsencrypt.org/) 
 certificates will be generated and automatically renewed for your routes.
+
 ```
 metadata:
   annotations:
     kubernetes.io/tls-acme: "true"
 ``` 
-As a guide its best to set this value of this annotation to `false` while you are setting things up and then switch 
-it to `true` when you are finished as Let's Encrypt has fairly strict quotas on the number of certificates that 
+
+As a guide its best to set this value of this annotation to `false` while you
+are setting things up and then switch it to `true` when you are finished as
+Let's Encrypt has fairly strict quotas on the number of certificates that 
 can be generated and its easy to exceed this when testing.
 
 ## Availability
 
 ### Publish your application
 Let users know that your application is available for use.
-On the current ORN production site this involved adding a link to your app (the public routes) in this 
-[landing page](https://home.prod.openrisknet.org/).
+On the current ORN production site this involved adding a link to your app
+(the public routes) in this [landing page](https://home.prod.openrisknet.org/).
 
 To do this edit the `index.html` in this [GitHub repo](https://github.com/OpenRiskNet/landing_page).
 Committing a change to this repo will result in the page automatically being redeployed a few minutes 
@@ -126,7 +132,8 @@ Also, add your application to the [list of services](https://openrisknet.org/e-i
 on the main ORN website.
 
 ### Service discoverability
-Make your services discoverable by the ORN Service Registry by adding annotations to your Service defintions that the 
+Make your services discoverable by the ORN Service Registry by adding
+annotations to your Service defintions that the 
 registry will discover when your services start or stop.
 
 This is described in [[Annotating-your-service-to-make-it-discoverable]].
