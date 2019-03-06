@@ -129,14 +129,17 @@ registry will discover when your services start or stop.
 
 This is described in [[Annotating-your-service-to-make-it-discoverable]].
 
-## Health checks
-Make sure your pods have health checks.
+## Health checks ('Probes')
+Make sure your pods have health checks. OpenShift uses these to determine
+whether to attach any designated **Service** to your Pod and also to
+determine whether the application behind the service is *healthy*.
 
-A simple `http://pod.ip/ping` returning a 200 response is usually sufficient.
-This allows readiness and liveness checks to be described in your deployment and allows K8S to better
-manage your pods (e.g. restart if they become unresponsive).
+They are extremely valuable and our FAQ on the topic
+[OpenShift Container Probes](https://github.com/OpenRiskNet/home/blob/master/openshift/knowledge-base/container-probes.md)
+provides some some helpful guidance.
 
-_TODO - describe this further_.
+>   Use of a **liveness** probe is beneficial but remember that
+    OpenShift will restart your Pod if this probe fails. 
 
 ## Define resource limits
 
