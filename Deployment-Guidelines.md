@@ -39,20 +39,28 @@ AIM: your containers can be run without the need to modify the default security 
 
 ## Project user
 
-You should create an OpenShift user that is unique to your project.
-
-The VE is likely to have an `admin` user. It is tempting to use this user because
-you can do _anything_. The problem with this user is that you can do _anything_!
+The VE is likely to have an `admin` user (or one can be created using the `system:admin` user).
+It is tempting to use this user because you can do _anything_. 
+The problem with this user is that you can do _anything_!
 But please avoid the OpenShift `admin` user.
 
-Where possible use `admin` to create
-a user that is specific to your deployment/project with limited privileges
-(See SCC below) and instead of adding the required _privilege__ to your new user
-ask yourself whether you can avoid the privilege.
+If you are logged in as a standard user ([see here](https://github.com/OpenRiskNet/home/blob/master/openshift/knowledge-base/github-login.md) for details) then you initially have very few privileges and you cannot access existing projects.
+You can however create a new project, and you will then be an `admin` for that project (note: this assumes the default
+configuration - the ability to create new projects can be disabled for normal users). Having created the new project
+you can do pretty well whatever you want within that project and that is usually a good approach. If you need access to
+other projects (e.g. to be able to access a database or SSO in the `openrisknet-infra`) then you either need to request
+access from an `admin` user in that project, or a `cluster-admin` user, or ask them to perform the necessary operations
+on your behalf.   
+
+In some cases it might be more appropriate to perform operations as a less privileged user. You can either remove the
+`admin` role from your user or create an additional user for that purpose.
 
 Incidentally, a low-privilege `developer` user may already be available on the VE.
-If so, and you'd prefer not to create your own user, use `developer` to create
-the project and deploy the application.
+If so you can use `developer` to create the project and deploy the application.
+
+Instead of adding the required __privilege__ to your new user ask yourself whether you can avoid the privilege.
+
+More information is present in the next section. 
 
 ## Project SA and SCC
 
@@ -60,9 +68,8 @@ OpenShift _users_ create projects and deploy applications but actions
 performed by the launched Pods take place using a **Service Account** (SA) whose
 actions are constrained by a **Security Context Constraint** (SCC). If
 you do not specify a service account in your application a built-in (`default`)
-account ans SCC is used. This account has limited privileges,
-especially with regard to allowing containers to run
-that need to be run as root.
+account and SCC is used. This account has limited privileges,
+especially with regard to allowing containers to run that need to be run as root.
 
 Resist the temptation, easy though it is, to adjust the capabilities of the
 `default` service account. Instead create (using the `admin` account) your own account,
