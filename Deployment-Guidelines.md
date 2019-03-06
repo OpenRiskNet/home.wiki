@@ -41,7 +41,9 @@ AIM: your containers can be run without the need to modify the default security 
 
 The VE is likely to have an `admin` user. It is tempting to use this user because
 you can do _anything_. The problem with this user is that you can do _anything_!
-But please avoid the OpenShift `admin` user. Where possible use `admin` to create
+But please avoid the OpenShift `admin` user.
+
+Where possible use `admin` to create
 a user that is specific to your deployment/project with limited privileges
 (See SCC below) and instead of adding the required _privilege__ to your new user
 ask yourself whether you can avoid the privilege.
@@ -52,20 +54,43 @@ the project and deploy the application.
 
 ## Create project-specific service accounts and SCCs
 
-Use project-specific _Service Accounts_. When pods are deployed they
-are deployed by built-in service account called `default`. This account
-has limited privileges, especially with regard to allowing containers to run
+OpenShift _users_ create projects and deploy applications but actions
+performed by the launched Pods take place using a **Servcie Account** whose
+actions are constrained by a **Security Context Constraint** (SCC). If
+you do not specify a service account in your application a built-in (`default`)
+account ans SCC is used. This account has limited privileges,
+especially with regard to allowing containers to run
 that need to be run as root.
 
-Rather than adjusting the capabilities of the  default account is is
-recommended that (as `admin`) you create a service account
-for each project. You can then adjust the privilege of this account
-without disturbing the system-wide `default`.
+Resist the temptation, easy though it is, to adjust the capabilities of the
+`default` service account. Instead create (using the `admin` account) your own account,
+which is typically done project-by-project. You can then adjust the privilege
+of your project-specific service account without disturbing the system-wide `default`.
 
 An OpenShift blog that describes **Service Accounts** and the related topic
-of **Security Context Constraints** (SCCs), which controls the actions that a
-pod can perform and what it has the ability to access, can be found
+of **Security Context Constraints** (SCCs), which control the actions that a
+Pod can perform and what it has the ability to access, can be found
 in the article [Understanding Service Accounts and SCCs](https://blog.openshift.com/understanding-service-accounts-sccs/).
+
+With a service account created in your project you define the **Service Account**
+alongside the container definition
+in your application template. Ideally your template should be parameterised
+so that a lot of significant information can be provided externally. A
+typical template definition might look like this (edited for readability): -
+
+```
+parameters:
+- name: APP_SA
+  value: my-servise-Account
+  
+objects:
+- kind: DeploymentConfig
+  apiVersion: v1
+  spec:
+    template:
+      spec:
+        serviceAccountName: ${APP_SA}
+```
 
 ## Routes should run over HTTPS
 
@@ -168,3 +193,4 @@ There are several approaches, but the 2 most common may be:
 1. Rebuild and deploy when updated code is pushed to GitHub.
 
 _TODO - describe this further_.
+
