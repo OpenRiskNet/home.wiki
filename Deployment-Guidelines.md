@@ -25,7 +25,10 @@ We are proposing different levels of compliance for ORN applications:
     using either the Template Service Broker or the Ansible Service Broker
     (note: in future 'Operators' will likely supersede these).
 
-We recommend that all applications aim to get to at least level 2. 
+We recommend that all applications aim to get to at least level 2.
+
+A document describing the current status of ORN partner applications can be found 
+[here](https://docs.google.com/spreadsheets/d/1Pia2_3bedWBGUgOKoSAv8vjtoEltGqeL1Q_HRnnGjPI/edit#gid=0).
 
 # Requirements for Level 2 compliance
 
