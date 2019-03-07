@@ -84,7 +84,9 @@ OpenRiskNet is defining a mechanism for describing services and data that facili
 * [[Annotating your service to make it discoverable]]
 * [[Annotating API to make it queryable]]
 
-## Developer sections for use cases
+## Developer sections for use cases and case studies
+* [Case study descriptions](https://openrisknet.org/e-infrastructure/development/case-studies/)
+* [Jupyter notebooks](https://github.com/OpenRiskNet/notebooks)
 * [[UseCase-2-Pseudocode]]
 
 ## Reports
