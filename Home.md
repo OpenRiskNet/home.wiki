@@ -32,7 +32,8 @@ The [OKD Orchestrator](https://github.com/InformaticsMatters/okd-orchestrator)
 allows you to define the topology of your cluster using _deployment configurations_
 that are designed to simplify and automate cluster formation. The _configurations_
 are YAML files that the orchestrator interprets, uses to create your compute
-instances and deploy and finally configure OpenShift OKD v3.11.
+instances and deploy and finally configure OpenShift OKD v3.11. More information can be found
+in this [webinar](https://openrisknet.org/events/57/).
 
 The orchestrator contains two example cluster definitions
 and initial support for AWS and _Bare Metal_ cluster hardware.
@@ -60,6 +61,10 @@ required) and any _persistent storage_.
 *   [[Deployment-Guidelines]]: Guidelines for deploying applications to an ORN VE
 *   [[Glossary]] of the terms used in the project
 *   [[Tips-and-tricks]]
+
+A list of applications running on the ORN reference environment can be found [here](https://home.prod.openrisknet.org/).
+
+A catalog of all ORN applications can be found on the [ORN web site](https://openrisknet.org/e-infrastructure/services/).
 
 ## Inter-operable OpenRiskNet Services
 
