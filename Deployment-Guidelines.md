@@ -172,7 +172,8 @@ provides some some helpful guidance.
 ## Define resource requests and limits
 OpenShift accommodates the definition of *Resource* **requests** and **limits**
 for your Pods providing OpenShift with guidance on its
-needs for the **CPU** and **Memory**.
+needs for the **CPU** and **Memory**. A good description of these can be found in this 
+[blog post](https://blog.openshift.com/full-cluster-capacity-management-monitoring-openshift/).
 
 When defined, OpenShift will use the values to schedule the Pod onto a node
 with sufficient available resources and ensure that the
