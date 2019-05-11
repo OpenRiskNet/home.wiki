@@ -1,5 +1,14 @@
 This page describes how you annotate your OpenAPI/Swagger definition to be queryable by the OpenRiskNet [SPARQL service](http://orn-registry-openrisknet-registry.prod.openrisknet.org/).
 
+### Purpose
+
+An important concept of OpenRiskNet is the idea that we should try to make REST or similar HTTP based APIs semantically understandable for machines and humans. To fulfill this purpose, we combine several technologies:
+
+* OpenAPI for documenting the technical API structure (HTTP endpoints, json structure of responses and requests, ...). This can be parsed by various tools to e.g. [generate client libraries automatically for specific APIs](https://github.com/swagger-api/swagger-codegen) but also to generate interactive documentation for human developers (e.g. you can follow the View in SwaggerUI link on any service in the [ORN registry](http://orn-registry-openrisknet-registry.prod.openrisknet.org/).
+* JsonLD in the OpenAPI json document to be able to transform the entire OpenAPI document into the RDF data model and use ontology annotations. This can be done on a high level of operations as well as on a fine-grained level of individual json keys in the request and response descriptions by mapping json keys to ontology terms.
+
+### High level annotation
+
 The very first entry will describe your service as an OpenRiskNet service.
 
 ```yaml
@@ -52,7 +61,11 @@ parameters:
         type: string
 ```
 
-Since `inchi` is a keyword and is described in the JSON-LD definition of the SPARQL service with an ontology URI it will be automatically converted.
+### Fine grained annotations
+
+Every json key can be mapped to an ontology term that will then be used as a predicate in the rdf data model. This allows developers of APIs to annotate complex json response/return types on the level of individual keys and thus at a much finer granularity onr:expects and orn:returns structures above.
+
+Here `inchi` is a json key and is described in the JSON-LD definition with an ontology URI it will be automatically converted.
 
 ```json
 {"@context": {
