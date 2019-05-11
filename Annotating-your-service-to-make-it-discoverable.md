@@ -1,4 +1,4 @@
-This page describes how you incorporate your service into the [OpenRiskNet registry](http://orn-registry-openrisknet-registry.prod.openrisknet.org/) once you have provided [OpenAPI and JsonLD descriptors](Writing-OpenAPI-and-JSON-LD-descriptors).
+This page describes how you incorporate your service into the [OpenRiskNet registry](http://orn-registry-openrisknet-registry.prod.openrisknet.org/) once you have provided [OpenAPI and JsonLD descriptors](Writing-OpenAPI-and-JSON-LD-descriptors). This only applies to services that run within an OpenRiskNet VRE. For services that run elsewhere on the internet these annotations below are not used and instead the registry can be informed about these external services and where to access their OpenAPI and JsonLD descriptors.
 
 The OpenRiskNet registry runs in the OpenRiskNet VRE and listens for service and routes starting or stopping. When one starts the registry inspects the OpenAPI+JsonLD definition and adds it to the list of known services. When it stops it is removed from the list.
 
@@ -6,7 +6,7 @@ An OpenShift service is used internally within the OpenShift cluster (e.g. by an
 
 And OpenShift route is a bridge from the outside to an OpenShift service (e.g. to allow a service to be accessed from your browser or an application running outside of the cluster.
 
-To be recognised by the ORN registry your service or route need to be annotated like this:
+To be recognised by the ORN registry your service need to be annotated like this:
 
 ```yaml
 kind: Service
