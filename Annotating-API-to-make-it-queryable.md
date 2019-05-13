@@ -27,6 +27,7 @@ Here is a simple plain JsonLD example that should hopefully clarify the concept:
 This will be transcribed to the following triples:
 
 |subject|predicate|object|
+|-------|---------|------|
 |_:b0|http://openrisknet.org/schema#address|_:b1|
 |_:b0|http://openrisknet.org/schema#name|Jane Doe|
 |_:b1|http://openrisknet.org/schema#street|Wall street|
