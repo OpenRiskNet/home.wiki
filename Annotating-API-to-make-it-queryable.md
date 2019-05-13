@@ -52,6 +52,12 @@ The `x-orn-@context` definition has to be renamed to `@context` manually if you 
 
 Here again we use the @vocab definition to give a default mapping of Json keys to URIs. We then alias `x-orn-@id` to be functionally equivalent to the JsonLD construct `@id` and the same with `x-orn-@type` to `@type`. Finally, we define a convenience URI shortcut `x-orn` to mean "http://openrisknet.org/schema#" so we can map write shorter mappings to the default URIs.
 
+### Finding ontology terms and fallback strategies
+
+When starting to annotate a service on a semantic level, it can be tricky to find good ontology terms to describe concepts. The [Ontology Lookup Service](https://www.ebi.ac.uk/ols/index) by the EBI is a very useful tool for finding terms via fulltext search and to understand the categorization of various ontologies further. By convention, the members of the OpenRiskNet consortium preferentially use the Enanomapper ontology that re-uses many other ontologies to define terms relevant for Toxicology.
+
+When the search for a fitting ontology term comes up short or if there is too much ambiguity, a temporary solution is to define an ad-hoc term with the `orn:my-ad-hoc-term` prefix (which will be expanded to a URI in the form "http://openrisknet.org/schema#my-ad-hoc-term"). Such a term can then be queried via SPARQL etc, even if it is not defined in an ontology and thus can't be reasoned about further.
+
 ### High level annotation
 
 The high level annotations are concerned with the basic building blocks of the API: The id of the service and the inputs and outputs of the endpoints (on a coarse level). Here we don't use fine-grained mappings inside the top level `x-orn-@context` section but instead use explicit annotations like `x-orn-@id` to specify ids for nodes like the top level or `x-orn:returns` to describe the high level output of an endpoint.
