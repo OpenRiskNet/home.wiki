@@ -60,7 +60,7 @@ This section contains a list of terms or abbreviations with their definition, us
 ### Organisations / infrastructures acronyms
 * CEFIC = European Chemical Industry Council
 * [diXa Data Warehouse](https://www.ebi.ac.uk/biostudies/diXa/studies/) = A collection of European Toxicogenomics experiments with cross-links to chemical and molecular medicine databases
-* DG CONNECT = The Directorate‑General of EC for Communications Networks, Content and Technology 
+* DG CONNECT = The Directorate‑General of EC for Communications Networks, Content and Technology
 * EC = European Commission
 * ECHA = European Chemicals Agency
 * EFPIA = European Federation of Pharmaceutical Industries and Associations
@@ -80,6 +80,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * [eNanoMapper](http://cordis.europa.eu/project/rcn/110961_en.html) = A Database and Ontology Framework for Nanomaterials Design and Safety Assessment (EU FP7 Project 2014-2017)
 * [eTox](http://cordis.europa.eu/project/rcn/203674_en.html) = Integrating bioinformatics and chemoinformatics approaches for the development of expert systems allowing the in silico prediction of toxicities (EU FP7 Project 2010-2016)
 * [HeCaTos](http://cordis.europa.eu/project/rcn/109458_en.html) - Hepatic and Cardiac Toxicity Systems modelling (EU FP7 Project 2013-2018)
+* [NanoCommons](https://cordis.europa.eu/project/rcn/212586/factsheet/en) - The European Nanotechnology Community Informatics Platform: Bridging data and disciplinary gaps for industry and regulators
 * [OpenRiskNet](http://cordis.europa.eu/project/rcn/206759_en.html) = Open e-Infrastructure to Support Data Sharing, Knowledge Integration and in silico Analysis and Modelling in Risk Assessment (EU H2020 Project 2016-2019)
 * [OpenTox](http://cordis.europa.eu/project/rcn/87812_en.html) = An Open Source Predictive Toxicology Framework (EU FP7 Project 2008-2011)
 * [PhenoMeNal](http://cordis.europa.eu/project/rcn/194953_en.html) - A comprehensive and standardised e-infrastructure for analysing medical metabolic phenotype data (EU H2020 Project 2015-2018)
@@ -92,4 +93,4 @@ This section contains a list of terms or abbreviations with their definition, us
 * [MetaP](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-metap/) = Metabolism Prediction
 * [AOPLink](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-aoplink/) = Identification and Linking of Data related to AOPWiki
 * [TGX](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-tgx/) = Toxicogenomics-based prediction and mechanism identification
-* [RevK](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-revk/) = Reverse dosimetry and PBPK prediction]
+* [RevK](https://openrisknet.org/e-infrastructure/development/case-studies/case-study-revk/) = Reverse dosimetry and PBPK prediction
