@@ -14,11 +14,13 @@ This section contains a list of terms or abbreviations with their definition, us
 * CI = Continuous Integration
 * CICD = Continuous Integration and Continuous Deployment
 * CLI = Command-line interface
+* CPU = Central Processing Unit
 * CS = Case Study
 * DoA = Description of Action
 * DoW = Description of Work
 * DW = Data Warehouse
 * ENM = Engineered Nanomaterials
+* GCP = Google Cloud Platform
 * GraphQL = Query language for APIs, and a server-side runtime for executing queries by using a type system defined for the data
 * FAIR = findable, accessible, interoperable and reusable
 * HPC = High Performance Computing
@@ -48,6 +50,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * SEND = Standard for Exchange of Nonclinical Data
 * SPARQL = SPARQL Protocol and RDF Query Language
 * SQL = Structured Query Language
+* SRA = Sequence Read Archive
 * SSO = Single sign-on
 * TLS = Transport Layer Security
 * TSB = Template Service Broker (OpenShift)
@@ -65,6 +68,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * ECHA = European Chemicals Agency
 * EFPIA = European Federation of Pharmaceutical Industries and Associations
 * EFSA = European Food Safety Authority
+* EGA = [The European Genome-phenome Archive](https://ega-archive.org/)
 * EMA = European Medicines Agency
 * EPA = Environmental Protection Agency
 * FDA = Food and Drug Administration in US
