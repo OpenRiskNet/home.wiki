@@ -62,7 +62,7 @@ When the search for a fitting ontology term comes up short or if there is too mu
 
 The high level annotations are concerned with the basic building blocks of the API: The id of the service and the inputs and outputs of the endpoints (on a coarse level). Here we don't use fine-grained mappings inside the top level `x-orn-@context` section but instead use explicit annotations like `x-orn-@id` to specify ids for nodes like the top level or `x-orn:returns` to describe the high level output of an endpoint.
 
-Below we give a top level `x-orn-@id` definition so that triples on the top level will have an explicit URI instead of using an anonymous node identifier. We also define the RDF type of the top level identity to be a "http://openrisknet.org/schema#Service"
+Below we give a top level `x-orn-@id` definition so that triples on the top level will have an explicit URI instead of using an anonymous node identifier (i.e. the root node id resolves to the given url instead of a blank node like in the examples above). We also define the RDF type of the top level identity to be a "http://openrisknet.org/schema#Service". This is an example of an ad-hoc term being used here instead of a URI from an ontology as a temporary measure until a fitting definition is found.
 
 ```yaml
 openapi: 3.0.0
@@ -75,40 +75,29 @@ and will be translated into:
 |-------|---------|------|
 |https://lazar.prod.openrisknet.org/ |	http://www.w3.org/1999/02/22-rdf-syntax-ns#type |	http://openrisknet.org/schema#Service |
 
-The following code shows the annotation of a single route: ([The whole API can be found here](https://github.com/OpenRiskNet/openapi-examples/blob/master/partner_apis/Johannes%20Gutenberg%20University/lazar.yaml))
-
 ```yaml
-'/compound/{InChI}':
-  get:
-    x-orn-@type: 'x-orn:Compound'
-    'x-orn:path': 'https://lazar.prod.openrisknet.org/compound/{InChI}'
-    'x-orn:method': Get
-    tags:
-      - compound
-    description: Get compound representation
-    parameters:
-      - $ref: '#/components/parameters/inchi'
-      - $ref: '#/components/parameters/subjectid'
-    responses:
-      '200':
-        description: OK
-        content:
-          application/json:
-            'x-orn:returns': application/json
-            schema:
-              'x-orn:property': InChI
-              type: string
-              example: InChI=1S/C6H6/c1-2-4-6-5-3-1/h1-6H
+/molWeight:
+    x-orn-@type: "x-orn:Prediction"
+    x-orn:expects:
+      x-orn-@id: "x-orn:Compound"
+    x-orn:returns:
+      x-orn-@id: "http://semanticscience.org/resource/CHEMINF_000088" # Enanomapper ontology term for molecular weight
+    get:
+      summary: Returns the molecular weight (calculated with rdkit)
+      parameters:
+      - "$ref": "#/parameters/smiles"
 ```
-Each `orn` annotations will be used to translate lines of code into RDF triples.
-For `parameters` a reference was used. This reference fully described is:
+Here the json-ld type of the /molWEight endpoint is set to the ad-hoc term http://openrisknet.org/schema#Prediction, and the high level concepts of "expects" and "returns" as high level semantic inputs and outputs are defined (using an ad-hoc and an actual ontology term respectively).
+
+For `parameters` an OpenAPI reference was used. Below is the definition of this in this example. Note that the semantic annotations (an @type definition that give the ontology term for smiles in the CHEMINF ontology) are used and are preserved (i.e. even though the semantic annotation is given in a different place in the OpenAPI definition, it will show up in the place where you would expect it logically in the JSON-LD)
 
 ```yaml
 parameters:
-    inchi:
-      name: InChI
+    smiles:
+      x-orn-@type: "http://semanticscience.org/resource/CHEMINF_000018"
+      name: Smiles
       in: path
-      description: InChI String
+      description: Smiles String
       required: true
       schema:
         type: string
@@ -116,7 +105,7 @@ parameters:
 
 ### Fine grained annotations
 
-Every json key can be mapped to an ontology term that will then be used as a predicate in the rdf data model. This allows developers of APIs to annotate complex json response/return types on the level of individual keys and thus at a much finer granularity onr:expects and orn:returns structures above.
+The above high level annotation is a useful overview, but it can be very useful for services to give semantic annotations on a finer level, namely that of the individual json object keys. Using the Json-ld context, every json key can be mapped to an ontology term that will then be used as a predicate in the rdf data model. This allows developers of APIs to annotate complex json response/return types on the level of individual keys and thus at a much finer granularity onr:expects and orn:returns structures above.
 
 Here `inchi` is a json key and is described in the JSON-LD definition with an ontology URI it will be automatically converted.
 
@@ -131,14 +120,26 @@ Here `inchi` is a json key and is described in the JSON-LD definition with an on
     "inchi": "http://semanticscience.org/resource/CHEMINF_000113",
     "inchikey": "http://semanticscience.org/resource/CHEMINF_000059",
     "cas": "http://semanticscience.org/resource/CHEMINF_000446"
-  }
+  },
+
+...
+
+      "properties": {
+        "inchi": {
+          "description": "Compound structure notated using InChI notation",
+          "type": "string"
+        }
+      }
+
 }
 ```
 
 |subject|predicate|object|
 |-------|---------|------|
-|_:b1   |http://semanticscience.org/resource/CHEMINF_000113 |_:b10 |
-|_:b10  |http://openrisknet.org/schema#description |InChI String^^http://www.w3.org/2001/XMLSchema#string |
-|_:b10 	|http://openrisknet.org/schema#in |path^^http://www.w3.org/2001/XMLSchema#string |
-|_:b10 	|http://openrisknet.org/schema#name |InChI^^http://www.w3.org/2001/XMLSchema#string |
-|_:b10 	|http://openrisknet.org/schema#required |true^^http://www.w3.org/2001/XMLSchema#boolean
+|_:b98  |http://semanticscience.org/resource/CHEMINF_000113 |_:b99 |
+|_:b99  |http://openrisknet.org/schema#description |Compound structure notated using InChI notation^^http://www.w3.org/2001/XMLSchema#string |
+
+
+### Examples
+
+A good source of exmaples is to look at the existing services running the OpenRiskNet reference instance by visiting the OpenRiskNet registry at [http://orn-registry-openrisknet-registry.prod.openrisknet.org/]. There, you can see active services and look at their OpenRiskNet annotated OpenAPI definitions (both the raw definition provided by the services and the "dereferenced" one after the preprocessing has been done to turn it into a valid JSON-LD document); you can look at SwaggerUI renderings of the OpenAPI definitions as a more human friendly view onto the APIs; and you can run SparQL queries to experiment with the kind of queries that can be done using the semantic annotations that were added to the services. At the time of writing, OpenRiskNet is still an ongoing project and different services still experiment with slightly different approaches to semantic annotation - so you will see some services doing things slightly different from others. For annotating your own services, the best guide is to think about what queries could be interesting to run for potential users and plan for annotations along these lines.
