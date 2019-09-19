@@ -18,6 +18,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * CS = Case Study
 * DoA = Description of Action
 * DoW = Description of Work
+* DPO = Data Protection Officer
 * DW = Data Warehouse
 * ENM = Engineered Nanomaterials
 * GCP = Google Cloud Platform
@@ -40,6 +41,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * OWL = Web Ontology Language
 * PBPK = Physiologically based pharmacokinetic
 * PK = Pharmacokinetic
+* POPD = Protection Of Personal Data
 * POSIX = Portable Operating System Interface
 * PostgreSQL = Object-relational database with an emphasis on extensibility and standards compliance
 * QL = Query Language
