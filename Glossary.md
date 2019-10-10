@@ -55,6 +55,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * SRA = Sequence Read Archive
 * SSO = Single sign-on
 * TLS = Transport Layer Security
+* TRL = Technology Readiness Level
 * TSB = Template Service Broker (OpenShift)
 * UC = Use Case
 * URI = Uniform Resource Identifier
