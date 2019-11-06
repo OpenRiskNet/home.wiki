@@ -48,6 +48,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * QSAR = Quantitative structure–activity relationship
 * REST = Representational State Transfer
 * RDF = Resource Description Framework
+* SAB = Scientific Advisory Board
 * SOM = Site of metabolism
 * SEND = Standard for Exchange of Nonclinical Data
 * SPARQL = SPARQL Protocol and RDF Query Language
