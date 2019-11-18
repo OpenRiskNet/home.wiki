@@ -18,20 +18,20 @@ metadata:
   annotations:
     openrisknet-static-services: <open-api-url>
 ``` 
-The value of `<open-api-url>` should the the HTTP(s) endpoint where your OpenAPI definition resides.
+The value of `<open-api-url>` should be the HTTP(s) endpoint where your OpenAPI definition resides.
 
 Real examples can be found for:
-* [chemidconvert](https://github.com/OpenRiskNet/home/blob/master/openshift/deployments/chemidconvert/chemidconvert-service.yaml#L8-L9)
+* [chemidconvert](https://github.com/DouglasConnect/ChemIdConvert/blob/master/openapi2019.yaml#L8-L9)
 * [Lazar](https://github.com/OpenRiskNet/home/blob/master/openshift/deployments/lazar/lazar-rest-template.yaml#L99-L100)
 
 What happens here is:
 
 1. The service or route starts in OpenShift and sends out a Kubernetes event for this.
-2. The ORN registry listens for events for a service or route starting.
+2. The OpenRiskNet registry listens for events for a service or route starting.
 3. When it finds such an event it inspects that annotations of the service looking for the `openrisknet-static-services` annotation.
-4. If it finds one it it goes to the URL specified by the annotation and fetches the OpenAPI definition.
+4. If it finds one it fetches the OpenAPI document at the URL specified by the annotation.
 5. That OpenAPI definition (along with its Json-LD additions) get incorporated into the registry and are presented as available services, and become queryable using SPARQL.
-6. The registry also listens for events for services and routes shutting down and when if finds these it removes those definitions from its database. 
+6. The registry also listens for events for services and routes shutting down and when it finds these it removes those definitions from its database. 
 
 ## Services not running inside a VRE
 
