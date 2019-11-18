@@ -21,7 +21,7 @@ metadata:
 The value of `<open-api-url>` should be the HTTP(s) endpoint where your OpenAPI definition resides.
 
 Real examples can be found for:
-* [chemidconvert](https://github.com/DouglasConnect/ChemIdConvert/blob/master/openapi2019.yaml#L8-L9)
+* [chemidconvert](https://github.com/DouglasConnect/ChemIdConvert/blob/master/openapi2019.yaml#L2-L3)
 * [Lazar](https://github.com/OpenRiskNet/home/blob/master/openshift/deployments/lazar/lazar-rest-template.yaml#L99-L100)
 
 What happens here is:
