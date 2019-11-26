@@ -61,6 +61,7 @@ This section contains a list of terms or abbreviations with their definition, us
 * UC = Use Case
 * URI = Uniform Resource Identifier
 * URL = Uniform Resource Locator
+* VE = Virtual Environment
 * VRE = Virtual Research Environment
 * WP = Work Package
 
