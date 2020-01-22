@@ -87,13 +87,18 @@ OpenRiskNet is defining a mechanism for describing services and data that facili
 ## Developer sections for use cases and case studies
 * [Case study descriptions](https://openrisknet.org/e-infrastructure/development/case-studies/)
 * [Jupyter notebooks](https://github.com/OpenRiskNet/notebooks)
-* [[UseCase-2-Pseudocode]]
+* [UseCase-2-Pseudocode](https://github.com/OpenRiskNet/home/wiki/UseCase-2-Pseudocode)
+* [e-Infrastructure for developers](https://openrisknet.org/e-infrastructure/developers/)
 
 ## Reports
 
 This work is described in the following deliverable reports to the EU:
 
 * [D2.1](https://doi.org/10.5281/zenodo.1479139) - Development infrastructure online
-* [D2.2](https://doi.org/10.5281/zenodo.1479444) - Initial API version provided to providers of services.
+* [D2.2](https://doi.org/10.5281/zenodo.1479444) - Initial API version provided to providers of services
 * [D2.3](https://doi.org/10.5281/zenodo.1479475) - Report on deployment of virtual infrastructures with service discovery and container orchestration
-* [D2.4](https://docs.google.com/document/d/1Vh3WUeABf6ac5-sf4QLvEZKkzUdVceha3dM_ZWf9MfQ/edit) - Final API available for internal and external service providers. _Note: this report is not yet approved and only available to project members_.
+* [D2.4](https://doi.org/10.5281/zenodo.2597061) - Final API available for internal and external service providers
+* [D2.5](https://doi.org/10.5281/zenodo.3256306) - Compute and data federation
+* D2.6 - Reference OpenRiskNet system available online (*this report will be publicly available after the approval by the EC*)
+
+All reports can be accessed also from the [OpenRiskNet Library](https://openrisknet.org/library/?category=Report&audience=&organisation=).
